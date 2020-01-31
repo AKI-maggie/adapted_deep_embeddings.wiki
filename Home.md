@@ -1,0 +1,1 @@
+This wiki is the main source of documentation for developers working with (or contributing to) the further development of "adapted_deep_embeddings" project. It tries to adapt a ProtoNet-based model to the new dataset supported by Aptos.
