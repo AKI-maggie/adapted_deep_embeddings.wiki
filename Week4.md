@@ -12,4 +12,5 @@ Different training options were tested for adaption training after the model fix
 **3. Tensorboard Implementation**<br/><br/>
 The original code did not put much effort into supporting model visualization on Tensorboard. Hence, I created a repository called "graphs/" and generated a file writer to record the model accuracy for both 1st and 2nd task training. The accuracy results would be recorded as scalar tensors and available to be visualised in the Tensorboard. The entire ProtoNet model is also now available for being visualized by generating the event type file by the writer.
 ![alt text](https://github.com/AKI-maggie/adapted_deep_embeddings/blob/maggie/reports/2.png)<br/>
+![alt text](https://github.com/AKI-maggie/adapted_deep_embeddings/blob/maggie/reports/3.png)<br/>
 
